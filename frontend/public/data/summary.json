@@ -6,7 +6,7 @@
   },
   "logoUrl": "https://status.torosaba.net/logo.svg",
   "github": "https://github.com/TORO-Server/TORO-Status",
-  "generatedAt": "2026-12-06T02:44:04.000Z",
+  "generatedAt": "2026-12-06T10:57:42.000Z",
   "sites": [
     {
       "slug": "toro-minecraft-server",
@@ -16,13 +16,13 @@
       "target": "torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 520,
+      "responseTime": 487,
       "players": {
-        "online": 0,
+        "online": 1,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -31,13 +31,12 @@
         "all": 98.99
       },
       "avgResponseTime": {
-        "24h": 489,
-        "7d": 459,
-        "30d": 451,
-        "all": 451
+        "24h": 514,
+        "7d": 465,
+        "30d": 450,
+        "all": 450
       },
       "sparkline": [
-        380,
         486,
         456,
         419,
@@ -84,7 +83,8 @@
         389,
         499,
         548,
-        520
+        520,
+        487
       ],
       "bars": [
         {
@@ -217,13 +217,13 @@
       "target": "minuma.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 474,
+      "responseTime": 501,
       "players": {
-        "online": 0,
+        "online": 1,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -232,13 +232,12 @@
         "all": 98.99
       },
       "avgResponseTime": {
-        "24h": 447,
-        "7d": 457,
-        "30d": 451,
-        "all": 451
+        "24h": 489,
+        "7d": 458,
+        "30d": 452,
+        "all": 452
       },
       "sparkline": [
-        395,
         481,
         448,
         410,
@@ -285,7 +284,8 @@
         333,
         482,
         500,
-        474
+        474,
+        501
       ],
       "bars": [
         {
@@ -418,13 +418,13 @@
       "target": "lgb.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 718,
+      "responseTime": 700,
       "players": {
-        "online": 0,
+        "online": 1,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -433,13 +433,12 @@
         "all": 98.99
       },
       "avgResponseTime": {
-        "24h": 608,
-        "7d": 613,
+        "24h": 663,
+        "7d": 622,
         "30d": 590,
         "all": 590
       },
       "sparkline": [
-        525,
         654,
         600,
         495,
@@ -486,7 +485,8 @@
         480,
         668,
         564,
-        718
+        718,
+        700
       ],
       "bars": [
         {
@@ -619,13 +619,13 @@
       "target": "doro.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 541,
+      "responseTime": 530,
       "players": {
-        "online": 0,
+        "online": 1,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -634,13 +634,12 @@
         "all": 98.99
       },
       "avgResponseTime": {
-        "24h": 472,
-        "7d": 454,
-        "30d": 451,
-        "all": 451
+        "24h": 494,
+        "7d": 460,
+        "30d": 452,
+        "all": 452
       },
       "sparkline": [
-        390,
         506,
         450,
         417,
@@ -687,7 +686,8 @@
         440,
         470,
         435,
-        541
+        541,
+        530
       ],
       "bars": [
         {
@@ -820,13 +820,13 @@
       "target": "toto.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 567,
+      "responseTime": 540,
       "players": {
-        "online": 0,
+        "online": 1,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -835,13 +835,12 @@
         "all": 98.99
       },
       "avgResponseTime": {
-        "24h": 464,
-        "7d": 465,
-        "30d": 461,
-        "all": 461
+        "24h": 503,
+        "7d": 473,
+        "30d": 462,
+        "all": 462
       },
       "sparkline": [
-        395,
         533,
         449,
         426,
@@ -888,7 +887,8 @@
         385,
         443,
         460,
-        567
+        567,
+        540
       ],
       "bars": [
         {
@@ -1021,10 +1021,10 @@
       "target": "https://map.torosaba.net/",
       "url": "https://map.torosaba.net/",
       "status": "up",
-      "responseTime": 306,
+      "responseTime": 265,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1033,13 +1033,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 274,
-        "7d": 227,
-        "30d": 411,
-        "all": 411
+        "24h": 267,
+        "7d": 231,
+        "30d": 408,
+        "all": 408
       },
       "sparkline": [
-        245,
         241,
         296,
         226,
@@ -1086,7 +1085,8 @@
         294,
         212,
         283,
-        306
+        306,
+        265
       ],
       "bars": [
         {
@@ -1219,10 +1219,10 @@
       "target": "https://3d-map.torosaba.net/",
       "url": "https://3d-map.torosaba.net/",
       "status": "up",
-      "responseTime": 169,
+      "responseTime": 196,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1231,13 +1231,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 183,
-        "7d": 179,
-        "30d": 364,
-        "all": 364
+        "24h": 181,
+        "7d": 181,
+        "30d": 360,
+        "all": 360
       },
       "sparkline": [
-        289,
         211,
         142,
         165,
@@ -1284,7 +1283,8 @@
         204,
         143,
         214,
-        169
+        169,
+        196
       ],
       "bars": [
         {
@@ -1417,10 +1417,10 @@
       "target": "https://pass-api.torosaba.net/",
       "url": "https://pass-api.torosaba.net/",
       "status": "up",
-      "responseTime": 643,
+      "responseTime": 650,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1429,13 +1429,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 618,
-        "7d": 746,
+        "24h": 655,
+        "7d": 736,
         "30d": 641,
         "all": 641
       },
       "sparkline": [
-        496,
         644,
         630,
         516,
@@ -1482,7 +1481,8 @@
         501,
         619,
         709,
-        643
+        643,
+        650
       ],
       "bars": [
         {
@@ -1615,10 +1615,10 @@
       "target": "https://sound.torosaba.net/",
       "url": "https://sound.torosaba.net/",
       "status": "up",
-      "responseTime": 185,
+      "responseTime": 228,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1627,13 +1627,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 231,
+        "24h": 237,
         "7d": 210,
-        "30d": 245,
-        "all": 245
+        "30d": 246,
+        "all": 246
       },
       "sparkline": [
-        220,
         284,
         181,
         258,
@@ -1680,7 +1679,8 @@
         204,
         239,
         295,
-        185
+        185,
+        228
       ],
       "bars": [
         {
@@ -1813,10 +1813,10 @@
       "target": "https://status.torosaba.net/",
       "url": "https://status.torosaba.net/",
       "status": "up",
-      "responseTime": 369,
+      "responseTime": 305,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-06T02:44:04.000Z",
+      "lastChecked": "2026-12-06T10:57:42.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1825,13 +1825,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 294,
-        "7d": 257,
+        "24h": 302,
+        "7d": 260,
         "30d": 268,
         "all": 268
       },
       "sparkline": [
-        242,
         314,
         226,
         291,
@@ -1878,7 +1877,8 @@
         272,
         245,
         289,
-        369
+        369,
+        305
       ],
       "bars": [
         {
