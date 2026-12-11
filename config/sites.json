@@ -65,13 +65,15 @@
       "slug": "toro-bluemap",
       "name": "TORO BlueMap",
       "type": "http",
-      "url": "https://3d-map.torosaba.net/"
+      "url": "https://3d-map.torosaba.net/",
+      "icon": "https://status.torosaba.net/logo.svg"
     },
     {
       "slug": "toro-pass-api",
       "name": "TORO Pass API",
       "type": "http",
-      "url": "https://pass-api.torosaba.net/"
+      "url": "https://pass-api.torosaba.net/",
+      "icon": "https://status.torosaba.net/logo.svg"
     },
     {
       "slug": "toro-sound",

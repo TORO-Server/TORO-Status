@@ -282,6 +282,37 @@ function extractFaviconUrl(html: string, baseUrl: string): string | null {
   }
 }
 
+// A derived favicon URL is only used when it actually serves an image.
+// A service that declares no icon, or whose root is not HTML, otherwise
+// ends up pointing at a /favicon.ico that does not exist, and the status
+// page renders a broken-image placeholder for it.
+async function verifyFaviconUrl(faviconUrl: string, timeoutMs: number): Promise<boolean> {
+  if (faviconUrl.startsWith("data:")) return true;
+  const headers = { "User-Agent": "TORO-Status/2.0 (+https://status.torosaba.net)" };
+  const budget = Math.min(timeoutMs, 5000);
+  try {
+    let res = await fetch(faviconUrl, {
+      method: "HEAD",
+      redirect: "follow",
+      signal: AbortSignal.timeout(budget),
+      headers,
+    });
+    if (res.status === 405 || res.status === 501) {
+      res = await fetch(faviconUrl, {
+        method: "GET",
+        redirect: "follow",
+        signal: AbortSignal.timeout(budget),
+        headers,
+      });
+    }
+    const contentType = res.headers.get("content-type") || "";
+    res.body?.cancel().catch(() => {});
+    return res.ok && (contentType.startsWith("image/") || contentType === "application/octet-stream");
+  } catch {
+    return false;
+  }
+}
+
 async function httpCheck(url: string, timeoutMs: number): Promise<CheckResult> {
   const start = performance.now();
   try {
@@ -305,6 +336,9 @@ async function httpCheck(url: string, timeoutMs: number): Promise<CheckResult> {
       } catch {
         favicon = null;
       }
+    }
+    if (favicon && !(await verifyFaviconUrl(favicon, timeoutMs))) {
+      favicon = null;
     }
 
     const responseTime = Math.round(performance.now() - start);
