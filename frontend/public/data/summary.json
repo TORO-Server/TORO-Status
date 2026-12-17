@@ -6,38 +6,37 @@
   },
   "logoUrl": "https://status.torosaba.net/logo.svg",
   "github": "https://github.com/TORO-Server/TORO-Status",
-  "generatedAt": "2026-12-17T00:31:54.000Z",
+  "generatedAt": "2026-12-17T06:35:00.000Z",
   "sites": [
     {
       "slug": "toro-minecraft-server",
       "name": "TORO Minecraft Server",
       "type": "minecraft",
-      "icon": "data:image/png;base64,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",
+      "icon": "data:image/png;base64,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",
       "target": "torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 436,
+      "responseTime": 517,
       "players": {
         "online": 0,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.7,
-        "all": 98.7
+        "30d": 98.72,
+        "all": 98.72
       },
       "avgResponseTime": {
-        "24h": 488,
-        "7d": 469,
+        "24h": 495,
+        "7d": 472,
         "30d": 453,
         "all": 453
       },
       "sparkline": [
-        503,
         null,
         440,
         456,
@@ -84,7 +83,8 @@
         500,
         561,
         466,
-        436
+        436,
+        517
       ],
       "bars": [
         {
@@ -217,28 +217,27 @@
       "target": "minuma.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 416,
+      "responseTime": 459,
       "players": {
         "online": 0,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.7,
-        "all": 98.7
+        "30d": 98.72,
+        "all": 98.72
       },
       "avgResponseTime": {
-        "24h": 452,
-        "7d": 447,
+        "24h": 454,
+        "7d": 448,
         "30d": 451,
         "all": 451
       },
       "sparkline": [
-        543,
         null,
         390,
         372,
@@ -285,7 +284,8 @@
         505,
         526,
         413,
-        416
+        416,
+        459
       ],
       "bars": [
         {
@@ -418,28 +418,27 @@
       "target": "lgb.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 426,
+      "responseTime": 553,
       "players": {
         "online": 0,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.7,
-        "all": 98.7
+        "30d": 98.72,
+        "all": 98.72
       },
       "avgResponseTime": {
-        "24h": 501,
-        "7d": 496,
+        "24h": 514,
+        "7d": 500,
         "30d": 575,
         "all": 575
       },
       "sparkline": [
-        680,
         null,
         503,
         542,
@@ -486,7 +485,8 @@
         503,
         605,
         471,
-        426
+        426,
+        553
       ],
       "bars": [
         {
@@ -619,28 +619,27 @@
       "target": "doro.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 423,
+      "responseTime": 471,
       "players": {
         "online": 0,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.7,
-        "all": 98.7
+        "30d": 98.72,
+        "all": 98.72
       },
       "avgResponseTime": {
-        "24h": 442,
-        "7d": 447,
+        "24h": 449,
+        "7d": 448,
         "30d": 450,
         "all": 450
       },
       "sparkline": [
-        504,
         null,
         388,
         367,
@@ -687,7 +686,8 @@
         550,
         504,
         398,
-        423
+        423,
+        471
       ],
       "bars": [
         {
@@ -820,28 +820,27 @@
       "target": "toto.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 422,
+      "responseTime": 508,
       "players": {
         "online": 0,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.7,
-        "all": 98.7
+        "30d": 98.72,
+        "all": 98.72
       },
       "avgResponseTime": {
-        "24h": 465,
-        "7d": 449,
-        "30d": 465,
-        "all": 465
+        "24h": 476,
+        "7d": 453,
+        "30d": 466,
+        "all": 466
       },
       "sparkline": [
-        451,
         null,
         386,
         374,
@@ -888,7 +887,8 @@
         481,
         567,
         405,
-        422
+        422,
+        508
       ],
       "bars": [
         {
@@ -1021,10 +1021,10 @@
       "target": "https://map.torosaba.net/",
       "url": "https://map.torosaba.net/",
       "status": "up",
-      "responseTime": 439,
+      "responseTime": 252,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1033,13 +1033,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 374,
-        "7d": 398,
-        "30d": 280,
-        "all": 280
+        "24h": 343,
+        "7d": 388,
+        "30d": 279,
+        "all": 279
       },
       "sparkline": [
-        171,
         186,
         225,
         297,
@@ -1086,7 +1085,8 @@
         752,
         266,
         416,
-        439
+        439,
+        252
       ],
       "bars": [
         {
@@ -1219,10 +1219,10 @@
       "target": "https://3d-map.torosaba.net/",
       "url": "https://3d-map.torosaba.net/",
       "status": "up",
-      "responseTime": 145,
+      "responseTime": 209,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1231,13 +1231,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 231,
-        "7d": 303,
+        "24h": 226,
+        "7d": 297,
         "30d": 213,
         "all": 213
       },
       "sparkline": [
-        154,
         201,
         211,
         233,
@@ -1284,7 +1283,8 @@
         659,
         205,
         343,
-        145
+        145,
+        209
       ],
       "bars": [
         {
@@ -1417,10 +1417,10 @@
       "target": "https://pass-api.torosaba.net/",
       "url": "https://pass-api.torosaba.net/",
       "status": "up",
-      "responseTime": 1217,
+      "responseTime": 1216,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1429,13 +1429,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 1142,
-        "7d": 1070,
-        "30d": 730,
-        "all": 730
+        "24h": 1161,
+        "7d": 1079,
+        "30d": 736,
+        "all": 736
       },
       "sparkline": [
-        598,
         593,
         426,
         642,
@@ -1482,7 +1481,8 @@
         1095,
         1295,
         915,
-        1217
+        1217,
+        1216
       ],
       "bars": [
         {
@@ -1615,10 +1615,10 @@
       "target": "https://sound.torosaba.net/",
       "url": "https://sound.torosaba.net/",
       "status": "up",
-      "responseTime": 136,
+      "responseTime": 233,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1627,13 +1627,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 305,
-        "7d": 343,
-        "30d": 259,
-        "all": 259
+        "24h": 287,
+        "7d": 335,
+        "30d": 258,
+        "all": 258
       },
       "sparkline": [
-        174,
         233,
         306,
         340,
@@ -1680,7 +1679,8 @@
         757,
         230,
         548,
-        136
+        136,
+        233
       ],
       "bars": [
         {
@@ -1813,10 +1813,10 @@
       "target": "https://status.torosaba.net/",
       "url": "https://status.torosaba.net/",
       "status": "up",
-      "responseTime": 161,
+      "responseTime": 312,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-17T00:31:54.000Z",
+      "lastChecked": "2026-12-17T06:35:00.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1825,13 +1825,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 375,
-        "7d": 393,
+        "24h": 360,
+        "7d": 387,
         "30d": 283,
         "all": 283
       },
       "sparkline": [
-        238,
         308,
         298,
         239,
@@ -1878,7 +1877,8 @@
         778,
         453,
         512,
-        161
+        161,
+        312
       ],
       "bars": [
         {
