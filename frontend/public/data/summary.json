@@ -6,38 +6,37 @@
   },
   "logoUrl": "https://status.torosaba.net/logo.svg",
   "github": "https://github.com/TORO-Server/TORO-Status",
-  "generatedAt": "2026-12-26T07:51:22.000Z",
+  "generatedAt": "2026-12-26T14:44:57.000Z",
   "sites": [
     {
       "slug": "toro-minecraft-server",
       "name": "TORO Minecraft Server",
       "type": "minecraft",
-      "icon": "data:image/png;base64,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",
+      "icon": "data:image/png;base64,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",
       "target": "torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 518,
+      "responseTime": 495,
       "players": {
-        "online": 0,
+        "online": 4,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.88,
-        "all": 98.88
+        "30d": 100,
+        "all": 100
       },
       "avgResponseTime": {
-        "24h": 414,
-        "7d": 458,
-        "30d": 459,
-        "all": 459
+        "24h": 418,
+        "7d": 461,
+        "30d": 460,
+        "all": 460
       },
       "sparkline": [
-        393,
         583,
         500,
         561,
@@ -84,7 +83,8 @@
         338,
         371,
         367,
-        518
+        518,
+        495
       ],
       "bars": [
         {
@@ -217,28 +217,27 @@
       "target": "minuma.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 507,
+      "responseTime": 534,
       "players": {
-        "online": 0,
+        "online": 4,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.88,
-        "all": 98.88
+        "30d": 100,
+        "all": 100
       },
       "avgResponseTime": {
-        "24h": 418,
-        "7d": 465,
-        "30d": 458,
-        "all": 458
+        "24h": 425,
+        "7d": 469,
+        "30d": 459,
+        "all": 459
       },
       "sparkline": [
-        339,
         573,
         505,
         526,
@@ -285,7 +284,8 @@
         349,
         348,
         385,
-        507
+        507,
+        534
       ],
       "bars": [
         {
@@ -418,28 +418,27 @@
       "target": "lgb.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 441,
+      "responseTime": 470,
       "players": {
-        "online": 0,
+        "online": 4,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.88,
-        "all": 98.88
+        "30d": 100,
+        "all": 100
       },
       "avgResponseTime": {
-        "24h": 415,
-        "7d": 467,
+        "24h": 398,
+        "7d": 469,
         "30d": 520,
         "all": 520
       },
       "sparkline": [
-        347,
         543,
         503,
         605,
@@ -486,7 +485,8 @@
         356,
         344,
         377,
-        441
+        441,
+        470
       ],
       "bars": [
         {
@@ -619,28 +619,27 @@
       "target": "doro.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 470,
+      "responseTime": 476,
       "players": {
-        "online": 0,
+        "online": 4,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.88,
-        "all": 98.88
+        "30d": 100,
+        "all": 100
       },
       "avgResponseTime": {
-        "24h": 420,
-        "7d": 462,
-        "30d": 458,
-        "all": 458
+        "24h": 409,
+        "7d": 465,
+        "30d": 459,
+        "all": 459
       },
       "sparkline": [
-        350,
         569,
         550,
         504,
@@ -687,7 +686,8 @@
         342,
         350,
         406,
-        470
+        470,
+        476
       ],
       "bars": [
         {
@@ -820,28 +820,27 @@
       "target": "toto.torosaba.net",
       "url": "https://torosaba.net/",
       "status": "up",
-      "responseTime": 397,
+      "responseTime": 495,
       "players": {
-        "online": 0,
+        "online": 4,
         "max": 100
       },
       "version": "1.12.2-26.3",
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.88,
-        "all": 98.88
+        "30d": 100,
+        "all": 100
       },
       "avgResponseTime": {
-        "24h": 404,
-        "7d": 460,
-        "30d": 457,
-        "all": 457
+        "24h": 395,
+        "7d": 463,
+        "30d": 458,
+        "all": 458
       },
       "sparkline": [
-        354,
         553,
         481,
         567,
@@ -888,7 +887,8 @@
         342,
         353,
         387,
-        397
+        397,
+        495
       ],
       "bars": [
         {
@@ -1021,10 +1021,10 @@
       "target": "https://map.torosaba.net/",
       "url": "https://map.torosaba.net/",
       "status": "up",
-      "responseTime": 369,
+      "responseTime": 260,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1033,13 +1033,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 355,
-        "7d": 314,
-        "30d": 302,
-        "all": 302
+        "24h": 335,
+        "7d": 316,
+        "30d": 303,
+        "all": 303
       },
       "sparkline": [
-        427,
         648,
         752,
         266,
@@ -1086,7 +1085,8 @@
         331,
         411,
         302,
-        369
+        369,
+        260
       ],
       "bars": [
         {
@@ -1219,10 +1219,10 @@
       "target": "https://3d-map.torosaba.net/",
       "url": "https://3d-map.torosaba.net/",
       "status": "up",
-      "responseTime": 559,
+      "responseTime": 327,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1231,13 +1231,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 399,
-        "7d": 290,
-        "30d": 253,
-        "all": 253
+        "24h": 404,
+        "7d": 297,
+        "30d": 254,
+        "all": 254
       },
       "sparkline": [
-        370,
         576,
         659,
         205,
@@ -1284,7 +1283,8 @@
         548,
         298,
         286,
-        559
+        559,
+        327
       ],
       "bars": [
         {
@@ -1417,10 +1417,10 @@
       "target": "https://pass-api.torosaba.net/",
       "url": "https://pass-api.torosaba.net/",
       "status": "up",
-      "responseTime": 989,
+      "responseTime": 1211,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1429,13 +1429,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 1044,
-        "7d": 1195,
-        "30d": 993,
-        "all": 993
+        "24h": 1020,
+        "7d": 1191,
+        "30d": 1000,
+        "all": 1000
       },
       "sparkline": [
-        975,
         1194,
         1095,
         1295,
@@ -1482,7 +1481,8 @@
         993,
         914,
         995,
-        989
+        989,
+        1211
       ],
       "bars": [
         {
@@ -1615,10 +1615,10 @@
       "target": "https://sound.torosaba.net/",
       "url": "https://sound.torosaba.net/",
       "status": "up",
-      "responseTime": 659,
+      "responseTime": 387,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1627,13 +1627,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 382,
-        "7d": 312,
-        "30d": 287,
-        "all": 287
+        "24h": 395,
+        "7d": 320,
+        "30d": 289,
+        "all": 289
       },
       "sparkline": [
-        388,
         619,
         757,
         230,
@@ -1680,7 +1679,8 @@
         329,
         294,
         307,
-        659
+        659,
+        387
       ],
       "bars": [
         {
@@ -1813,10 +1813,10 @@
       "target": "https://status.torosaba.net/",
       "url": "https://status.torosaba.net/",
       "status": "up",
-      "responseTime": 820,
+      "responseTime": 396,
       "players": null,
       "version": null,
-      "lastChecked": "2026-12-26T07:51:22.000Z",
+      "lastChecked": "2026-12-26T14:44:57.000Z",
       "error": null,
       "uptime": {
         "24h": 100,
@@ -1825,13 +1825,12 @@
         "all": 100
       },
       "avgResponseTime": {
-        "24h": 469,
-        "7d": 373,
-        "30d": 340,
-        "all": 340
+        "24h": 457,
+        "7d": 381,
+        "30d": 341,
+        "all": 341
       },
       "sparkline": [
-        407,
         619,
         778,
         453,
@@ -1878,7 +1877,8 @@
         342,
         378,
         348,
-        820
+        820,
+        396
       ],
       "bars": [
         {
